@@ -1,0 +1,21 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.local
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw source documents & unoptimized root photos (optimized versions live in src/assets & public)
+/ABOUT ME.pdf
+/CV.pdf
+/PROJECT OR WORK.pdf
+/WHAT I DO.pdf
+/information.pdf
+/Screenshot *.png
+/WhatsApp Image *.jpeg
+/src/assets/galib-devfest-laptop.webp
+/src/assets/galib-suit-id.webp
