@@ -82,9 +82,10 @@ function Hero() {
           src={PHOTOS.heroCutout}
           alt={IDENTITY.name}
           width={1060}
-          height={1808}
+          height={1805}
           fetchPriority="high"
           decoding="async"
+          draggable={false}
         />
       </div>
 
