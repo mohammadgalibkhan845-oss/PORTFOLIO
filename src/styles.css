@@ -1190,7 +1190,7 @@ a.count:hover {
 
 @media (width <= 640px) {
   .foot {
-    padding: 1.3rem var(--pad) 5.2rem;
+    padding: 1.3rem calc(var(--pad) + 64px) 1.3rem var(--pad);
     flex-direction: column;
   }
 }
@@ -1311,19 +1311,19 @@ a.count:hover {
   -webkit-mask-image: linear-gradient(
     to bottom,
     #000 0%,
-    #000 62%,
-    rgba(0, 0, 0, 0.72) 74%,
-    rgba(0, 0, 0, 0.28) 86%,
-    rgba(0, 0, 0, 0.05) 95%,
+    #000 68%,
+    rgba(0, 0, 0, 0.75) 78%,
+    rgba(0, 0, 0, 0.3) 88%,
+    rgba(0, 0, 0, 0.06) 95%,
     transparent 100%
   );
   mask-image: linear-gradient(
     to bottom,
     #000 0%,
-    #000 62%,
-    rgba(0, 0, 0, 0.72) 74%,
-    rgba(0, 0, 0, 0.28) 86%,
-    rgba(0, 0, 0, 0.05) 95%,
+    #000 68%,
+    rgba(0, 0, 0, 0.75) 78%,
+    rgba(0, 0, 0, 0.3) 88%,
+    rgba(0, 0, 0, 0.06) 95%,
     transparent 100%
   );
   user-select: none;
@@ -1473,13 +1473,11 @@ a.count:hover {
   }
   .hero-word {
     width: calc(100vw - 1rem);
-    top: 30%;
+    top: 56%;
   }
   .hero-figure {
-    height: 90%;
-    max-width: 90vw;
-    object-fit: contain;
-    bottom: 2%;
+    height: 82%;
+    bottom: 14%;
   }
   .hero-bottom {
     flex-direction: column;
